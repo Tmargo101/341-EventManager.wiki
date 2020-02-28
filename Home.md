@@ -1,4 +1,3 @@
 # EventManger Wiki
 
-## 341 Starter Files:
-[Files](/StarterFiles/)
+Starter Files & Database Backups are available by cloning this wiki.
